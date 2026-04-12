@@ -35,7 +35,7 @@ from .tny_format import convert_tny_to_ppm
 # Utilities (for advanced use)
 from .utils import clip, getbit, pack
 
-__version__ = "1.5.0"
+__version__ = "1.6"
 
 __all__ = [
     # DSK handling
